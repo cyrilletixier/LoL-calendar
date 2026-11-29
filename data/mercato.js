@@ -4,7 +4,7 @@
    statut: "officiel" | "rumeur", joueur, role: "TOP" | "JNG" | "MID" | "ADC" | "SUP" ("" si inconnu),
    clubSource (arrivée) ou clubDestination (départ, sigle de data/teams.js ou nom), commentaire: "" ou clé traduite
    (retraite, accord, rachat), source (adresse) }. Champ inconnu : "".
-   N'ajouter que des mouvements dont la source est vérifiable. État au 27 novembre 2026. */
+   N'ajouter que des mouvements dont la source est vérifiable. État au 29 novembre 2026. */
 window.LOL_MERCATO = {
   "BFX": [
     {"date": "2026-11-20", "type": "arrivée", "statut": "officiel", "joueur": "Vincenzo", "role": "JNG", "clubSource": "", "commentaire": "", "source": "https://www.strafe.com/news/read/lck-2027-transfer-market-tracker-all-moves/"},
@@ -65,6 +65,8 @@ window.LOL_MERCATO = {
     {"date": "2026-10-28", "type": "prolongation", "statut": "officiel", "joueur": "Casting", "role": "TOP", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lck-hanjin-brion-officialise-la-prolongation-de-son-cinq-de-depart-pour-2027_137404"}
   ],
   "C9": [
+    {"date": "2026-11-27", "type": "départ", "statut": "officiel", "joueur": "Tactical", "role": "ADC", "clubDestination": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lcs-cloud9-officialise-les-departs-de-thanatos-tactical-et-vulcan_137763"},
+    {"date": "2026-11-27", "type": "départ", "statut": "officiel", "joueur": "Vulcan", "role": "SUP", "clubDestination": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lcs-cloud9-officialise-les-departs-de-thanatos-tactical-et-vulcan_137763"},
     {"date": "2026-11-26", "type": "départ", "statut": "officiel", "joueur": "Thanatos", "role": "TOP", "clubDestination": "BFX", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lck-bnk-fearx-rapatrie-thanatos-en-pour-verrouiller-sa-toplane_137739"},
     {"date": "2026-11-19", "type": "arrivée", "statut": "rumeur", "joueur": "Frog", "role": "TOP", "clubSource": "KRX", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lck-les-premieres-annonces-tombent-du-cote-des-equipes-coreennes_137656"},
     {"date": "2026-11-16", "type": "départ", "statut": "rumeur", "joueur": "Vulcan", "role": "SUP", "clubDestination": "SR", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/le-mercato-league-of-legends-de-lintersaison-2026-2027-tous-les-transferts-toutes-les-rumeurs_137145"},
