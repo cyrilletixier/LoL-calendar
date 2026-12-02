@@ -38,6 +38,11 @@ jobs:
         with:
           # Upload entire repository
           path: '.'
+          # Nom unique par tentative : un re-run du même run ne crée plus
+          # d'artefacts homonymes (« Multiple artifacts named github-pages »).
+          name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
+        with:
+          artifact_name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
