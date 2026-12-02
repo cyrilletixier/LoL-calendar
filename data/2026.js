@@ -124,7 +124,7 @@
         links: [["riot", "https://support.riotgames.com/{sup}/league-of-legends/events/league-of-legends-season-3-act-i"], ["patch", "26.15"]] },
       { id: "e-hol",        lane: "event", kind: "event", d0: "09-10", links: [NEWS_HOL, ["patch", "26.18"]] },
       { id: "e-heartsteel", lane: "event", kind: "event", d0: "10-07", links: [["patch", "26.20"]] },
-      { id: "e-winterrift", lane: "event", kind: "event", d0: "11-18", d1: "12-31", approx: true, planned: true, links: [["patch", "26.23"]] },
+      { id: "e-winterrift", lane: "event", kind: "event", d0: "11-18", d1: "12-31", approx: true, links: [["patch", "26.23"]] },
 
       /* International */
       { id: "i-americas", lane: "intl", kind: "intl", d0: "03-11", d1: "03-15", approx: true, links: [FST], r: { w: "FUR", l: "C9", s: "3-0" } },
