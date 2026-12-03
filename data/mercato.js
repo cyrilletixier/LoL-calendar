@@ -97,7 +97,8 @@ window.LOL_MERCATO = {
     {"date": "2026-11-20", "type": "prolongation", "statut": "officiel", "joueur": "deokdam", "role": "ADC", "commentaire": "", "source": "https://x.com/Sheep_Esports/status/2123731260141142403"},
     {"date": "2026-11-17", "type": "arrivée", "statut": "officiel", "joueur": "Cuzz", "role": "JNG", "clubSource": "KT", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lck-les-premieres-annonces-tombent-du-cote-des-equipes-coreennes_137656"},
     {"date": "2026-11-16", "type": "prolongation", "statut": "officiel", "joueur": "DuDu", "role": "TOP", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/le-mercato-league-of-legends-de-lintersaison-2026-2027-tous-les-transferts-toutes-les-rumeurs_137145"},
-    {"date": "2026-11", "type": "arrivée", "statut": "officiel", "joueur": "Ucal", "role": "MID", "clubSource": "KRX", "commentaire": "", "source": "https://rostermania.lol/fr"}
+    {"date": "2026-11", "type": "arrivée", "statut": "officiel", "joueur": "Ucal", "role": "MID", "clubSource": "KRX", "commentaire": "", "source": "https://rostermania.lol/fr"},
+    {"date": "2026-11-19", "type": "arrivée", "statut": "officiel", "joueur": "Bluffing", "role": "SUP", "clubSource": "", "commentaire": "", "source": "https://www.strafe.com/news/read/lck-2027-transfer-market-tracker-all-moves/"}
   ],
   "FLY": [
     {"date": "2026-11-24", "type": "départ", "statut": "officiel", "joueur": "Quad", "role": "MID", "clubDestination": "", "commentaire": "", "source": "https://lolnow.gg/lol-2027-roster-changes/"},
