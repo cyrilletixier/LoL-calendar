@@ -21,7 +21,7 @@ window.LOL_I18N.fr = {
     agendaAria: "Agenda mois par mois",
     monthJumpAria: "Aller au mois",
     tlNote: "Cliquez sur une barre pour afficher sa fiche. Contour pointillé : dates approximatives. Les patchs sortent à la date indiquée, heure du Pacifique.",
-    footer: "Calendrier de fan, sans lien avec Riot Games. Données arrêtées au 6 décembre 2026 : les dates futures peuvent encore bouger.",
+    footer: "Calendrier de fan, sans lien avec Riot Games. Données arrêtées au 19 décembre 2026 : les dates futures peuvent encore bouger.",
     show: "Afficher",
     all: "Tout",
     gameOnly: "En jeu seulement",
@@ -137,7 +137,7 @@ window.LOL_I18N.fr = {
   },
 
   sources: [
-    ["Riot Games : calendrier officiel des patchs 2026", "https://support.riotgames.com/fr-fr/league-of-legends/gameplay/patch-schedule-league-of-legends"],
+    ["Riot Games : calendrier officiel des patchs 2026 et 2027", "https://support.riotgames.com/fr-fr/league-of-legends/gameplay/patch-schedule-league-of-legends"],
     ["Riot Games : Saison 3, Acte 1", "https://support.riotgames.com/en-us/league-of-legends/events/league-of-legends-season-3-act-i"],
     ["Riot Games : Saison 3, pass Worlds 2026", "https://support.riotgames.com/en-us/league-of-legends/events/league-of-legends-season-3-worlds-2026"],
     ["Sheep Esports : dates du First Stand, du MSI et des Worlds 2026", "https://www.sheepesports.com/articles/date-of-the-first-stand-mid-season-invitational-and-worlds-in-2026/en"],
@@ -150,6 +150,8 @@ window.LOL_I18N.fr = {
     ["2027 · SiGMA : lieux des compétitions internationales 2026 et 2027", "https://sigma.world/news/league-of-legends-reveals-global-esports-locations-for-2026-and-2027/"],
     ["2027 · VPEsports : l'Esports Nations Cup repoussée à novembre 2027", "https://vpesports.com/lol/news/esports-nations-cup-moves-from-november-2026-to-november-2027/"],
     ["2027 · LoL Esports : le LEC 2027, un aperçu de l'année (début le 15 janvier)", "https://lolesports.com/en-GB/news/2027-lec-a-look-at-the-year-ahead"],
+    ["2027 · LoL Esports : la LCS 2027, Split 1 (Lock-In du 23 janvier au 14 mars)", "https://lolesports.com/news/lcs-2027-split-1-updates"],
+    ["2027 · Terra : calendrier de la Copa CBLOL 2027 (23 janvier – 14 mars)", "https://www.terra.com.br/esportes/riot-games-divulga-calendario-e-formato-da-copa-cblol-2027,a2fb235adf7594837fa244f398599505isjgcz1y.html"],
     ["2025 · esports.gg : calendrier des patchs 2025", "https://esports.gg/news/league-of-legends/when-is-the-next-lol-update-league-of-legends-2025-patch-schedule/"],
     ["2025 · Riot Games : Trials of Twilight, Acte II", "https://support.riotgames.com/en-us/league-of-legends/events/league-of-legends-trials-of-twilight-act-ii"],
     ["2025 · LoL Esports : guide de la saison 2025", "https://lolesports.com/en-US/season/113470241010388072/handbook"],
@@ -170,6 +172,7 @@ window.LOL_I18N.fr = {
     ["2009–2023 · alviran.net : dates de sortie de tous les champions", "https://alviran.net/blog/lol-champions-release-order-every-champion-2026/"],
     ["Mercato 2026-2027 · Team aAa : suivi des effectifs et table des rumeurs", "https://www.team-aaa.com/fr/actualite/le-roster-tracker-du-mercato-lol-intersaison-2026-2027_137566"],
     ["Mercato 2026-2027 · Strafe : suivi des transferts LEC", "https://www.strafe.com/news/read/lec-2027-transfer-market-tracker-all-moves-so-far/"],
+    ["Mercato 2026-2027 · Strafe : suivi des transferts LCS", "https://www.strafe.com/news/read/lcs-2027-transfer-market-tracker-all-roster-moves-so-far/"],
     ["Mercato 2026-2027 · Rostermania", "https://rostermania.lol/fr"]
   ],
 
@@ -523,6 +526,9 @@ window.LOL_I18N.fr = {
       "lfl-su": { notes: "Galions, invaincus en saison, s'inclinent en finale le 12 septembre. Date de début approximative." }
     },
     2027: {
+      "p01": { notes: "Début de la saison 2027. Dates des patchs 2027 : calendrier officiel de Riot, susceptible de changer." },
+      "lcs-li": { notes: "Premier split de la LCS 2027 : phase de groupes de quatre semaines (deux groupes de quatre, séries en Bo3), puis phase à élimination de quatre semaines en Bo3 et Bo5. Finale les 13 et 14 mars." },
+      "cb-cup": { place: "São Paulo, Brésil", notes: "Huit équipes en matchs simples, les quatre premières qualifiées pour les playoffs, les quatre suivantes en barrages. Finale le 14 mars 2027." },
       "lec-v": { notes: "Début du Winter Split le 15 janvier 2027 (annonce officielle du LEC). Trois splits en 2027 (Winter, Spring, Summer), séries en Bo3 et playoffs en Bo5, pas de Bo1. Date de fin pas encore annoncée." },
       "i-fst": { place: "Chine", notes: "Édition « All In » exceptionnelle, plus grande que d'habitude, déplacée de l'Asie du Sud-Est vers la Chine (retour en Asie du Sud-Est en 2028). Ville et dates pas encore connues ; format annoncé en janvier. Période habituelle : mi-mars." },
       "i-msi": { place: "Valence, Espagne", notes: "Feria de València, première fois que le MSI se tient en Espagne. Prévu entre juin et juillet 2027, jours exacts pas encore connus." },
