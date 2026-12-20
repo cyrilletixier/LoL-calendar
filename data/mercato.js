@@ -4,7 +4,7 @@
    statut: "officiel" | "rumeur", joueur, role: "TOP" | "JNG" | "MID" | "ADC" | "SUP" ("" si inconnu),
    clubSource (arrivée) ou clubDestination (départ, sigle de data/teams.js ou nom), commentaire: "" ou clé traduite
    (retraite, accord, rachat), source (adresse) }. Champ inconnu : "".
-   N'ajouter que des mouvements dont la source est vérifiable. État au 19 décembre 2026. */
+   N'ajouter que des mouvements dont la source est vérifiable. État au 20 décembre 2026. */
 window.LOL_MERCATO = {
   "BFX": [
     {"date": "2026-11-20", "type": "arrivée", "statut": "officiel", "joueur": "Vincenzo", "role": "JNG", "clubSource": "", "commentaire": "", "source": "https://www.strafe.com/news/read/lck-2027-transfer-market-tracker-all-moves/"},
@@ -18,11 +18,19 @@ window.LOL_MERCATO = {
     {"date": "2026-11-26", "type": "départ", "statut": "officiel", "joueur": "Taeyoon", "role": "ADC", "clubDestination": "KT", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lck-les-premieres-annonces-tombent-du-cote-des-equipes-coreennes_137656"}
   ],
   "BLG": [
+    {"date": "2026-12-13", "type": "arrivée", "statut": "rumeur", "joueur": "Keshi", "role": "TOP", "clubSource": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"},
     {"date": "2026-11-17", "type": "fin de contrat", "statut": "officiel", "joueur": "Bin", "role": "TOP", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"},
     {"date": "2026-11-17", "type": "fin de contrat", "statut": "officiel", "joueur": "Viper", "role": "ADC", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"},
     {"date": "2026-12-04", "type": "départ", "statut": "officiel", "joueur": "Viper", "role": "ADC", "clubDestination": "KRX", "commentaire": "", "source": "https://www.strafe.com/news/read/lck-2027-transfer-market-tracker-all-moves/"}
   ],
   "TES": [
+    {"date": "2026-12-17", "type": "départ", "statut": "officiel", "joueur": "Creme", "role": "MID", "clubDestination": "JDG", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"},
+    {"date": "2026-12-17", "type": "départ", "statut": "officiel", "joueur": "Zhuo", "role": "", "clubDestination": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"},
+    {"date": "2026-12-17", "type": "départ", "statut": "officiel", "joueur": "Tian", "role": "JNG", "clubDestination": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"},
+    {"date": "2026-12-18", "type": "arrivée", "statut": "officiel", "joueur": "fengyue", "role": "SUP", "clubSource": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"},
+    {"date": "2026-12-18", "type": "arrivée", "statut": "officiel", "joueur": "Junhao", "role": "JNG", "clubSource": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"},
+    {"date": "2026-12-18", "type": "arrivée", "statut": "officiel", "joueur": "HongQ", "role": "MID", "clubSource": "JDG", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"},
+    {"date": "2026-12-18", "type": "arrivée", "statut": "officiel", "joueur": "JiaQi", "role": "ADC", "clubSource": "IG", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"},
     {"date": "2026-11-17", "type": "fin de contrat", "statut": "officiel", "joueur": "369", "role": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"},
     {"date": "2026-11-17", "type": "fin de contrat", "statut": "officiel", "joueur": "Tian", "role": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"},
     {"date": "2026-11-17", "type": "fin de contrat", "statut": "officiel", "joueur": "Creme", "role": "MID", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"},
@@ -30,6 +38,13 @@ window.LOL_MERCATO = {
     {"date": "2026-11-17", "type": "fin de contrat", "statut": "officiel", "joueur": "Zhuo", "role": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"}
   ],
   "IG": [
+    {"date": "2026-12-18", "type": "départ", "statut": "officiel", "joueur": "JiaQi", "role": "ADC", "clubDestination": "TES", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"},
+    {"date": "2026-12-18", "type": "prolongation", "statut": "officiel", "joueur": "Meiko", "role": "SUP", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"},
+    {"date": "2026-12-18", "type": "prolongation", "statut": "officiel", "joueur": "Wei", "role": "JNG", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"},
+    {"date": "2026-12-18", "type": "prolongation", "statut": "officiel", "joueur": "TheShy", "role": "TOP", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"},
+    {"date": "2026-12-18", "type": "arrivée", "statut": "officiel", "joueur": "chesterbb", "role": "ADC", "clubSource": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-invictus-gaming-verrouille-son-noyau-et-recrute-elk-zika-et-bigwei-pour-2027_137910"},
+    {"date": "2026-12-18", "type": "arrivée", "statut": "officiel", "joueur": "Zika", "role": "TOP", "clubSource": "WBG", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-invictus-gaming-verrouille-son-noyau-et-recrute-elk-zika-et-bigwei-pour-2027_137910"},
+    {"date": "2026-12-18", "type": "arrivée", "statut": "officiel", "joueur": "Elk", "role": "ADC", "clubSource": "WBG", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-invictus-gaming-verrouille-son-noyau-et-recrute-elk-zika-et-bigwei-pour-2027_137910"},
     {"date": "2026-11-17", "type": "fin de contrat", "statut": "officiel", "joueur": "TheShy", "role": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"},
     {"date": "2026-11-17", "type": "fin de contrat", "statut": "officiel", "joueur": "Wei", "role": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"},
     {"date": "2026-11-17", "type": "fin de contrat", "statut": "officiel", "joueur": "JiaQi", "role": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"},
@@ -37,7 +52,12 @@ window.LOL_MERCATO = {
     {"date": "2026-11-17", "type": "fin de contrat", "statut": "officiel", "joueur": "Meiko", "role": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"}
   ],
   "JDG": [
-    {"date": "2026-11-25", "type": "départ", "statut": "rumeur", "joueur": "GALA", "role": "", "clubDestination": "WBG", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"},
+    {"date": "2026-12-17", "type": "arrivée", "statut": "officiel", "joueur": "YiNova", "role": "TOP", "clubSource": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"},
+    {"date": "2026-12-17", "type": "prolongation", "statut": "officiel", "joueur": "Xiaoxu", "role": "TOP", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"},
+    {"date": "2026-12-17", "type": "arrivée", "statut": "officiel", "joueur": "Tarzan", "role": "JNG", "clubSource": "AL", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"},
+    {"date": "2026-12-17", "type": "arrivée", "statut": "officiel", "joueur": "Creme", "role": "MID", "clubSource": "TES", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"},
+    {"date": "2026-12-18", "type": "départ", "statut": "officiel", "joueur": "HongQ", "role": "MID", "clubDestination": "TES", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"},
+    {"date": "2026-12-19", "type": "départ", "statut": "officiel", "joueur": "GALA", "role": "ADC", "clubDestination": "WBG", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-weibo-gaming-prolonge-xiaohu-et-officialise-gala-later-et-cryin_137917"},
     {"date": "2026-11-17", "type": "fin de contrat", "statut": "officiel", "joueur": "Xiaoxu", "role": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"},
     {"date": "2026-11-17", "type": "fin de contrat", "statut": "officiel", "joueur": "JunJia", "role": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"},
     {"date": "2026-11-17", "type": "fin de contrat", "statut": "officiel", "joueur": "xiaofeng", "role": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"},
@@ -45,7 +65,14 @@ window.LOL_MERCATO = {
     {"date": "2026-11-17", "type": "fin de contrat", "statut": "officiel", "joueur": "GALA", "role": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"}
   ],
   "WBG": [
-    {"date": "2026-11-25", "type": "arrivée", "statut": "rumeur", "joueur": "GALA", "role": "", "clubSource": "JDG", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"},
+    {"date": "2026-12-18", "type": "départ", "statut": "officiel", "joueur": "Zika", "role": "TOP", "clubDestination": "IG", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-invictus-gaming-verrouille-son-noyau-et-recrute-elk-zika-et-bigwei-pour-2027_137910"},
+    {"date": "2026-12-18", "type": "départ", "statut": "officiel", "joueur": "Elk", "role": "ADC", "clubDestination": "IG", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-invictus-gaming-verrouille-son-noyau-et-recrute-elk-zika-et-bigwei-pour-2027_137910"},
+    {"date": "2026-12-19", "type": "arrivée", "statut": "rumeur", "joueur": "Ming", "role": "SUP", "clubSource": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-weibo-gaming-prolonge-xiaohu-et-officialise-gala-later-et-cryin_137917"},
+    {"date": "2026-12-19", "type": "arrivée", "statut": "rumeur", "joueur": "Guwon", "role": "JNG", "clubSource": "Ninjas in Pyjamas", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-weibo-gaming-prolonge-xiaohu-et-officialise-gala-later-et-cryin_137917"},
+    {"date": "2026-12-19", "type": "arrivée", "statut": "rumeur", "joueur": "HOYA", "role": "TOP", "clubSource": "Ninjas in Pyjamas", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-weibo-gaming-prolonge-xiaohu-et-officialise-gala-later-et-cryin_137917"},
+    {"date": "2026-12-19", "type": "arrivée", "statut": "officiel", "joueur": "Later", "role": "ADC", "clubSource": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-weibo-gaming-prolonge-xiaohu-et-officialise-gala-later-et-cryin_137917"},
+    {"date": "2026-12-19", "type": "prolongation", "statut": "officiel", "joueur": "Xiaohu", "role": "MID", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-weibo-gaming-prolonge-xiaohu-et-officialise-gala-later-et-cryin_137917"},
+    {"date": "2026-12-19", "type": "arrivée", "statut": "officiel", "joueur": "GALA", "role": "ADC", "clubSource": "JDG", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-weibo-gaming-prolonge-xiaohu-et-officialise-gala-later-et-cryin_137917"},
     {"date": "2026-11-17", "type": "fin de contrat", "statut": "officiel", "joueur": "Zika", "role": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"},
     {"date": "2026-11-17", "type": "fin de contrat", "statut": "officiel", "joueur": "Xiaohao", "role": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"},
     {"date": "2026-11-17", "type": "fin de contrat", "statut": "officiel", "joueur": "Xiaohu", "role": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"},
@@ -54,6 +81,8 @@ window.LOL_MERCATO = {
     {"date": "2026-11-17", "type": "fin de contrat", "statut": "officiel", "joueur": "Moham", "role": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"}
   ],
   "AL": [
+    {"date": "2026-12-17", "type": "arrivée", "statut": "rumeur", "joueur": "Tian", "role": "JNG", "clubSource": "TES", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"},
+    {"date": "2026-12-17", "type": "départ", "statut": "officiel", "joueur": "Tarzan", "role": "JNG", "clubDestination": "JDG", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"},
     {"date": "2026-11-24", "type": "arrivée", "statut": "rumeur", "joueur": "Monki", "role": "", "clubSource": "Team WE", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"},
     {"date": "2026-11-17", "type": "fin de contrat", "statut": "officiel", "joueur": "Shanks", "role": "MID", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"}
   ],
@@ -256,6 +285,7 @@ window.LOL_MERCATO = {
     {"date": "2026-11-19", "type": "arrivée", "statut": "officiel", "joueur": "Deft", "role": "ADC", "clubSource": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lck-nongshim-redforce-officialise-le-recrutement-de-deft-pour-la-saison-2027_137686"}
   ],
   "SHF": [
+    {"date": "2026-12-19", "type": "départ", "statut": "officiel", "joueur": "Trymbi", "role": "SUP", "clubDestination": "PAIN", "commentaire": "", "source": "https://maisesports.com.br/copa-cblol-2027-pain-anuncia-elenco-e-comissao-tecnica"},
     {"date": "2026-11-25", "type": "arrivée", "statut": "rumeur", "joueur": "Daglas", "role": "JNG", "clubSource": "TH", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lec-shifters-bouclerait-son-effectif-2027-avec-le-recrutement-de-daglas-comme-jungler_137736"},
     {"date": "2026-11-25", "type": "arrivée", "statut": "rumeur", "joueur": "Adam", "role": "TOP", "clubSource": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lec-shifters-bouclerait-son-effectif-2027-avec-le-recrutement-de-daglas-comme-jungler_137736"},
     {"date": "2026-11-20", "type": "arrivée", "statut": "rumeur", "joueur": "SamD", "role": "ADC", "clubSource": "NAVI", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lec-shifters-lancerait-sa-reconstruction-avec-le-recrutement-de-samd_137699"},
@@ -349,5 +379,28 @@ window.LOL_MERCATO = {
     {"date": "2026-12-07", "type": "départ", "statut": "officiel", "joueur": "Sajed", "role": "ADC", "clubDestination": "", "commentaire": "", "source": "https://www.strafe.com/news/read/lcs-2027-transfer-market-tracker-all-roster-moves-so-far/"},
     {"date": "2026-12-07", "type": "départ", "statut": "officiel", "joueur": "callme", "role": "MID", "clubDestination": "", "commentaire": "", "source": "https://www.strafe.com/news/read/lcs-2027-transfer-market-tracker-all-roster-moves-so-far/"},
     {"date": "2026-12-07", "type": "départ", "statut": "officiel", "joueur": "KryRa", "role": "JNG", "clubDestination": "", "commentaire": "", "source": "https://www.strafe.com/news/read/lcs-2027-transfer-market-tracker-all-roster-moves-so-far/"}
+  ],
+  "LNG": [
+    {"date": "2026-12-12", "type": "arrivée", "statut": "rumeur", "joueur": "TheHank", "role": "SUP", "clubSource": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"},
+    {"date": "2026-12-12", "type": "arrivée", "statut": "rumeur", "joueur": "1xn", "role": "SUP", "clubSource": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"},
+    {"date": "2026-12-12", "type": "arrivée", "statut": "rumeur", "joueur": "Clozer", "role": "MID", "clubSource": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"},
+    {"date": "2026-12-12", "type": "arrivée", "statut": "rumeur", "joueur": "xiaofang", "role": "JNG", "clubSource": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"},
+    {"date": "2026-12-12", "type": "arrivée", "statut": "rumeur", "joueur": "Rich", "role": "TOP", "clubSource": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"},
+    {"date": "2026-12-11", "type": "départ", "statut": "officiel", "joueur": "sheer", "role": "TOP", "clubDestination": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"},
+    {"date": "2026-12-11", "type": "départ", "statut": "officiel", "joueur": "MISSING", "role": "SUP", "clubDestination": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"},
+    {"date": "2026-12-11", "type": "départ", "statut": "officiel", "joueur": "Nia", "role": "MID", "clubDestination": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"},
+    {"date": "2026-12-11", "type": "départ", "statut": "officiel", "joueur": "Ycx", "role": "SUP", "clubDestination": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"},
+    {"date": "2026-12-11", "type": "départ", "statut": "officiel", "joueur": "Weiwei", "role": "JNG", "clubDestination": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"}
+  ],
+  "RED": [
+    {"date": "2026-12-19", "type": "départ", "statut": "officiel", "joueur": "STEPZ", "role": "JNG", "clubDestination": "PAIN", "commentaire": "", "source": "https://maisesports.com.br/copa-cblol-2027-pain-anuncia-elenco-e-comissao-tecnica"}
+  ],
+  "PAIN": [
+    {"date": "2026-12-19", "type": "arrivée", "statut": "officiel", "joueur": "Trymbi", "role": "SUP", "clubSource": "SHF", "commentaire": "", "source": "https://maisesports.com.br/copa-cblol-2027-pain-anuncia-elenco-e-comissao-tecnica"},
+    {"date": "2026-12-19", "type": "arrivée", "statut": "officiel", "joueur": "Rabelo", "role": "ADC", "clubSource": "LOUD", "commentaire": "", "source": "https://maisesports.com.br/copa-cblol-2027-pain-anuncia-elenco-e-comissao-tecnica"},
+    {"date": "2026-12-19", "type": "arrivée", "statut": "officiel", "joueur": "STEPZ", "role": "JNG", "clubSource": "RED", "commentaire": "", "source": "https://maisesports.com.br/copa-cblol-2027-pain-anuncia-elenco-e-comissao-tecnica"}
+  ],
+  "LOUD": [
+    {"date": "2026-12-19", "type": "départ", "statut": "officiel", "joueur": "Rabelo", "role": "ADC", "clubDestination": "PAIN", "commentaire": "", "source": "https://maisesports.com.br/copa-cblol-2027-pain-anuncia-elenco-e-comissao-tecnica"}
   ]
 };

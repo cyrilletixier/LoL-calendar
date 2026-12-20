@@ -1,4 +1,4 @@
-/* Données 2027 connues au 19 décembre 2026 (format décrit dans data/2026.js).
+/* Données 2027 connues au 20 décembre 2026 (format décrit dans data/2026.js).
    Calendrier officiel des patchs (Riot), débuts du LEC, de la LCS et du CBLOL annoncés ; pour les compétitions
    internationales, seuls les lieux et quelques dates provisoires sont connus : elles restent planned (annoncé)
    et approx (dates approximatives) tant que Riot n'a pas publié le calendrier.
@@ -6,7 +6,7 @@
 (function () {
   window.LOL_DATA = window.LOL_DATA || { years: {} };
   window.LOL_DATA.years[2027] = {
-    /* Composition 2027 par sigle d'équipe (vue Mercato), état au 19 décembre 2026. statut : "confirmé" (annonce officielle
+    /* Composition 2027 par sigle d'équipe (vue Mercato), état au 20 décembre 2026. statut : "confirmé" (annonce officielle
        ou contrat en cours donné sans balise rumeur) ou "rumeur". Les postes non pourvus ou inconnus sont absents. */
     rosters: {
       "FNC": [{ joueur: "Soboro", role: "TOP", statut: "rumeur" }, { joueur: "Yike", role: "JNG", statut: "rumeur" }, { joueur: "Vladi", role: "MID", statut: "rumeur" }, { joueur: "Doggo", role: "ADC", statut: "rumeur" }, { joueur: "Labrov", role: "SUP", statut: "rumeur" }],
@@ -37,7 +37,10 @@
       "DSG": [{ joueur: "Srtty", role: "TOP", statut: "confirmé" }, { joueur: "Contractz", role: "JNG", statut: "confirmé" }, { joueur: "Phymini", role: "MID", statut: "confirmé" }, { joueur: "Yakkey", role: "ADC", statut: "confirmé" }, { joueur: "Mixtsure", role: "SUP", statut: "confirmé" }],
       "SLY": [{ joueur: "Maynter", role: "TOP", statut: "confirmé" }, { joueur: "Boukada", role: "JNG", statut: "confirmé" }, { joueur: "Toffe", role: "MID", statut: "confirmé" }, { joueur: "Cypher", role: "ADC", statut: "confirmé" }, { joueur: "Thumb", role: "SUP", statut: "confirmé" }],
       "GL": [{ joueur: "Carlsen", role: "TOP", statut: "confirmé" }, { joueur: "Skeanz", role: "JNG", statut: "rumeur" }, { joueur: "Serin", role: "MID", statut: "rumeur" }, { joueur: "Ruep", role: "ADC", statut: "rumeur" }, { joueur: "Carry", role: "SUP", statut: "rumeur" }],
-      "KCB": [{ joueur: "TaoXu", role: "TOP", statut: "rumeur" }, { joueur: "Oleg", role: "JNG", statut: "rumeur" }, { joueur: "PandaHamza", role: "MID", statut: "rumeur" }, { joueur: "Looki", role: "ADC", statut: "rumeur" }, { joueur: "Myrtus", role: "SUP", statut: "rumeur" }]
+      "KCB": [{ joueur: "TaoXu", role: "TOP", statut: "rumeur" }, { joueur: "Oleg", role: "JNG", statut: "rumeur" }, { joueur: "PandaHamza", role: "MID", statut: "rumeur" }, { joueur: "Looki", role: "ADC", statut: "rumeur" }, { joueur: "Myrtus", role: "SUP", statut: "rumeur" }],
+      "PAIN": [{ joueur: "Boal", role: "TOP", statut: "confirmé" }, { joueur: "STEPZ", role: "JNG", statut: "confirmé" }, { joueur: "Namiru", role: "MID", statut: "confirmé" }, { joueur: "Rabelo", role: "ADC", statut: "confirmé" }, { joueur: "Trymbi", role: "SUP", statut: "confirmé" }],
+      "IG": [{ joueur: "TheShy", role: "TOP", statut: "confirmé" }, { joueur: "Zika", role: "TOP", statut: "confirmé" }, { joueur: "Wei", role: "JNG", statut: "confirmé" }, { joueur: "Rookie", role: "MID", statut: "confirmé" }, { joueur: "Elk", role: "ADC", statut: "confirmé" }, { joueur: "chesterbb", role: "ADC", statut: "confirmé" }, { joueur: "Meiko", role: "SUP", statut: "confirmé" }],
+      "WBG": [{ joueur: "HOYA", role: "TOP", statut: "rumeur" }, { joueur: "Guwon", role: "JNG", statut: "rumeur" }, { joueur: "Xiaohu", role: "MID", statut: "confirmé" }, { joueur: "GALA", role: "ADC", statut: "confirmé" }, { joueur: "Later", role: "ADC", statut: "confirmé" }, { joueur: "Ming", role: "SUP", statut: "rumeur" }]
     },
     items: [
       /* Fin de la Saison 3 de 2026 (5 janvier 2027) */
