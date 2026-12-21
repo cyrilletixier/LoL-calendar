@@ -4,7 +4,7 @@
    statut: "officiel" | "rumeur", joueur, role: "TOP" | "JNG" | "MID" | "ADC" | "SUP" ("" si inconnu),
    clubSource (arrivée) ou clubDestination (départ, sigle de data/teams.js ou nom), commentaire: "" ou clé traduite
    (retraite, accord, rachat), source (adresse) }. Champ inconnu : "".
-   N'ajouter que des mouvements dont la source est vérifiable. État au 20 décembre 2026. */
+   N'ajouter que des mouvements dont la source est vérifiable. État au 21 décembre 2026. */
 window.LOL_MERCATO = {
   "BFX": [
     {"date": "2026-11-20", "type": "arrivée", "statut": "officiel", "joueur": "Vincenzo", "role": "JNG", "clubSource": "", "commentaire": "", "source": "https://www.strafe.com/news/read/lck-2027-transfer-market-tracker-all-moves/"},
@@ -67,7 +67,7 @@ window.LOL_MERCATO = {
   "WBG": [
     {"date": "2026-12-18", "type": "départ", "statut": "officiel", "joueur": "Zika", "role": "TOP", "clubDestination": "IG", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-invictus-gaming-verrouille-son-noyau-et-recrute-elk-zika-et-bigwei-pour-2027_137910"},
     {"date": "2026-12-18", "type": "départ", "statut": "officiel", "joueur": "Elk", "role": "ADC", "clubDestination": "IG", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-invictus-gaming-verrouille-son-noyau-et-recrute-elk-zika-et-bigwei-pour-2027_137910"},
-    {"date": "2026-12-19", "type": "arrivée", "statut": "rumeur", "joueur": "Ming", "role": "SUP", "clubSource": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-weibo-gaming-prolonge-xiaohu-et-officialise-gala-later-et-cryin_137917"},
+    {"date": "2026-12-20", "type": "arrivée", "statut": "officiel", "joueur": "Ming", "role": "SUP", "clubSource": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-ming-fait-son-retour-en-competition-et-rejoint-weibo-gaming-pour-2027_137921"},
     {"date": "2026-12-19", "type": "arrivée", "statut": "rumeur", "joueur": "Guwon", "role": "JNG", "clubSource": "Ninjas in Pyjamas", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-weibo-gaming-prolonge-xiaohu-et-officialise-gala-later-et-cryin_137917"},
     {"date": "2026-12-19", "type": "arrivée", "statut": "rumeur", "joueur": "HOYA", "role": "TOP", "clubSource": "Ninjas in Pyjamas", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-weibo-gaming-prolonge-xiaohu-et-officialise-gala-later-et-cryin_137917"},
     {"date": "2026-12-19", "type": "arrivée", "statut": "officiel", "joueur": "Later", "role": "ADC", "clubSource": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-weibo-gaming-prolonge-xiaohu-et-officialise-gala-later-et-cryin_137917"},
@@ -83,7 +83,6 @@ window.LOL_MERCATO = {
   "AL": [
     {"date": "2026-12-17", "type": "arrivée", "statut": "rumeur", "joueur": "Tian", "role": "JNG", "clubSource": "TES", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"},
     {"date": "2026-12-17", "type": "départ", "statut": "officiel", "joueur": "Tarzan", "role": "JNG", "clubDestination": "JDG", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"},
-    {"date": "2026-11-24", "type": "arrivée", "statut": "rumeur", "joueur": "Monki", "role": "", "clubSource": "Team WE", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"},
     {"date": "2026-11-17", "type": "fin de contrat", "statut": "officiel", "joueur": "Shanks", "role": "MID", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"}
   ],
   "BRO": [
@@ -291,7 +290,7 @@ window.LOL_MERCATO = {
     {"date": "2026-11-20", "type": "arrivée", "statut": "rumeur", "joueur": "SamD", "role": "ADC", "clubSource": "NAVI", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lec-shifters-lancerait-sa-reconstruction-avec-le-recrutement-de-samd_137699"},
     {"date": "2026-11-20", "type": "arrivée", "statut": "rumeur", "joueur": "Kamiloo", "role": "MID", "clubSource": "KCB", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lec-shifters-ferait-revenir-kamiloo-sur-la-midlane-pour-le-lec-2027_137700"},
     {"date": "2026-11-20", "type": "arrivée", "statut": "rumeur", "joueur": "Fleshy", "role": "SUP", "clubSource": "VIT", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lec-shifters-verrouillerait-fleshy-au-poste-de-support-pour-2027_137703"},
-    {"date": "2026-11-18", "type": "départ", "statut": "rumeur", "joueur": "Sheo", "role": "JNG", "clubDestination": "VIT", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lec-sheo-sengagerait-avec-team-vitality_137681"},
+    {"date": "2026-12-18", "type": "départ", "statut": "officiel", "joueur": "Sheo", "role": "JNG", "clubDestination": "VIT", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lec-team-vitality-officialise-larrivee-de-sheo-et-boucle-son-effectif-2027_137909"},
     {"date": "2026-11-30", "type": "départ", "statut": "officiel", "joueur": "Rooster", "role": "TOP", "clubDestination": "G2", "commentaire": "", "source": "https://www.strafe.com/news/read/lec-2027-transfer-market-tracker-all-moves-so-far/"},
     {"date": "2026-09-29", "type": "départ", "statut": "officiel", "joueur": "Stend", "role": "SUP", "clubDestination": "", "commentaire": "retraite", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lec-stend-revoit-ses-plans-et-annonce-son-depart-a-la-retraite_137197"},
     {"date": "2026-08-24", "type": "départ", "statut": "officiel", "joueur": "nuc", "role": "MID", "clubDestination": "", "commentaire": "retraite", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lec-nuc-annonce-son-retrait-de-la-competition-apres-le-summer-split_136924"}
@@ -358,7 +357,7 @@ window.LOL_MERCATO = {
     {"date": "2026-11-17", "type": "départ", "statut": "officiel", "joueur": "Fiesta", "role": "MID", "clubDestination": "", "commentaire": "", "source": "https://www.strafe.com/news/read/lec-2027-transfer-market-tracker-all-moves-so-far/"},
     {"date": "2026-11-20", "type": "départ", "statut": "rumeur", "joueur": "FIESTA", "role": "MID", "clubDestination": "LOS", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/le-mercato-league-of-legends-de-lintersaison-2026-2027-tous-les-transferts-toutes-les-rumeurs_137145"},
     {"date": "2026-12-14", "type": "arrivée", "statut": "officiel", "joueur": "Targamas", "role": "SUP", "clubSource": "", "commentaire": "", "source": "https://team-aaa.com/fr/actualite/mercato-lol-lec-team-vitality-officialise-larrivee-de-targamas-au-poste-de-support_137884"},
-    {"date": "2026-11-18", "type": "arrivée", "statut": "rumeur", "joueur": "Sheo", "role": "JNG", "clubSource": "SHF", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lec-sheo-sengagerait-avec-team-vitality_137681"},
+    {"date": "2026-12-18", "type": "arrivée", "statut": "officiel", "joueur": "Sheo", "role": "JNG", "clubSource": "SHF", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lec-team-vitality-officialise-larrivee-de-sheo-et-boucle-son-effectif-2027_137909"},
     {"date": "2026-12-10", "type": "départ", "statut": "officiel", "joueur": "Naak Nako", "role": "TOP", "clubDestination": "LYON", "commentaire": "", "source": "https://www.ginx.tv/en/lyon-signs-naak-nako-2027-lcs"},
     {"date": "2026-12-16", "type": "arrivée", "statut": "officiel", "joueur": "Guti", "role": "MID", "clubSource": "T1 Academy", "commentaire": "", "source": "https://team-aaa.com/fr/actualite/mercato-lol-lec-team-vitality-officialise-le-retour-de-jopa-au-poste-dad-carry_137900"},
     {"date": "2026-11-16", "type": "départ", "statut": "officiel", "joueur": "Fleshy", "role": "SUP", "clubDestination": "", "commentaire": "", "source": "https://x.com/TeamVitalityLOL/status/2122366838302491015"},
@@ -402,5 +401,12 @@ window.LOL_MERCATO = {
   ],
   "LOUD": [
     {"date": "2026-12-19", "type": "départ", "statut": "officiel", "joueur": "Rabelo", "role": "ADC", "clubDestination": "PAIN", "commentaire": "", "source": "https://maisesports.com.br/copa-cblol-2027-pain-anuncia-elenco-e-comissao-tecnica"}
+  ],
+  "WE": [
+    {"date": "2026-12-08", "type": "départ", "statut": "officiel", "joueur": "Cube", "role": "TOP", "clubDestination": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-team-we-officialise-cinq-departs-et-prepare-sa-reconstruction-autour-de-monki_137834"},
+    {"date": "2026-12-08", "type": "départ", "statut": "officiel", "joueur": "Karis", "role": "MID", "clubDestination": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-team-we-officialise-cinq-departs-et-prepare-sa-reconstruction-autour-de-monki_137834"},
+    {"date": "2026-12-08", "type": "départ", "statut": "officiel", "joueur": "About", "role": "ADC", "clubDestination": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-team-we-officialise-cinq-departs-et-prepare-sa-reconstruction-autour-de-monki_137834"},
+    {"date": "2026-12-08", "type": "départ", "statut": "officiel", "joueur": "Erha", "role": "SUP", "clubDestination": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-team-we-officialise-cinq-departs-et-prepare-sa-reconstruction-autour-de-monki_137834"},
+    {"date": "2026-12-08", "type": "départ", "statut": "officiel", "joueur": "Tyrion", "role": "JNG", "clubDestination": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-team-we-officialise-cinq-departs-et-prepare-sa-reconstruction-autour-de-monki_137834"}
   ]
 };

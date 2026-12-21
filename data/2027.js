@@ -1,4 +1,4 @@
-/* Données 2027 connues au 20 décembre 2026 (format décrit dans data/2026.js).
+/* Données 2027 connues au 21 décembre 2026 (format décrit dans data/2026.js).
    Calendrier officiel des patchs (Riot), débuts du LEC, de la LCS et du CBLOL annoncés ; pour les compétitions
    internationales, seuls les lieux et quelques dates provisoires sont connus : elles restent planned (annoncé)
    et approx (dates approximatives) tant que Riot n'a pas publié le calendrier.
@@ -6,7 +6,7 @@
 (function () {
   window.LOL_DATA = window.LOL_DATA || { years: {} };
   window.LOL_DATA.years[2027] = {
-    /* Composition 2027 par sigle d'équipe (vue Mercato), état au 20 décembre 2026. statut : "confirmé" (annonce officielle
+    /* Composition 2027 par sigle d'équipe (vue Mercato), état au 21 décembre 2026. statut : "confirmé" (annonce officielle
        ou contrat en cours donné sans balise rumeur) ou "rumeur". Les postes non pourvus ou inconnus sont absents. */
     rosters: {
       "FNC": [{ joueur: "Soboro", role: "TOP", statut: "rumeur" }, { joueur: "Yike", role: "JNG", statut: "rumeur" }, { joueur: "Vladi", role: "MID", statut: "rumeur" }, { joueur: "Doggo", role: "ADC", statut: "rumeur" }, { joueur: "Labrov", role: "SUP", statut: "rumeur" }],
@@ -18,7 +18,7 @@
       "NAVI": [{ joueur: "Zest", role: "TOP", statut: "rumeur" }, { joueur: "Rhilech", role: "JNG", statut: "confirmé" }, { joueur: "Karis", role: "MID", statut: "rumeur" }, { joueur: "Supa", role: "ADC", statut: "rumeur" }, { joueur: "Parus", role: "SUP", statut: "rumeur" }],
       "SHF": [{ joueur: "Adam", role: "TOP", statut: "rumeur" }, { joueur: "Daglas", role: "JNG", statut: "rumeur" }, { joueur: "Kamiloo", role: "MID", statut: "rumeur" }, { joueur: "SamD", role: "ADC", statut: "rumeur" }, { joueur: "Fleshy", role: "SUP", statut: "rumeur" }],
       "SK": [{ joueur: "Kryze", role: "TOP", statut: "confirmé" }, { joueur: "Zicssi", role: "JNG", statut: "confirmé" }, { joueur: "SlowQ", role: "MID", statut: "confirmé" }, { joueur: "3XA", role: "ADC", statut: "confirmé" }, { joueur: "Lospa", role: "SUP", statut: "confirmé" }],
-      "VIT": [{ joueur: "Gakgos", role: "TOP", statut: "confirmé" }, { joueur: "Sheo", role: "JNG", statut: "rumeur" }, { joueur: "Guti", role: "MID", statut: "confirmé" }, { joueur: "Jopa", role: "ADC", statut: "confirmé" }, { joueur: "Targamas", role: "SUP", statut: "confirmé" }],
+      "VIT": [{ joueur: "Gakgos", role: "TOP", statut: "confirmé" }, { joueur: "Sheo", role: "JNG", statut: "confirmé" }, { joueur: "Guti", role: "MID", statut: "confirmé" }, { joueur: "Jopa", role: "ADC", statut: "confirmé" }, { joueur: "Targamas", role: "SUP", statut: "confirmé" }],
       "BFX": [{ joueur: "Thanatos", role: "TOP", statut: "confirmé" }, { joueur: "Vincenzo", role: "JNG", statut: "confirmé" }, { joueur: "VicLaLee", role: "MID", statut: "confirmé" }, { joueur: "Noah", role: "ADC", statut: "confirmé" }, { joueur: "Quantum", role: "SUP", statut: "confirmé" }],
       "BRO": [{ joueur: "Casting", role: "TOP", statut: "confirmé" }, { joueur: "Gideon", role: "JNG", statut: "confirmé" }, { joueur: "SeTab", role: "MID", statut: "confirmé" }, { joueur: "Teddy", role: "ADC", statut: "confirmé" }, { joueur: "Namgung", role: "SUP", statut: "confirmé" }],
       "DK": [{ joueur: "Doran", role: "TOP", statut: "confirmé" }, { joueur: "Kanavi", role: "JNG", statut: "confirmé" }, { joueur: "ShowMaker", role: "MID", statut: "confirmé" }, { joueur: "Smash", role: "ADC", statut: "confirmé" }, { joueur: "Delight", role: "SUP", statut: "confirmé" }],
@@ -40,7 +40,7 @@
       "KCB": [{ joueur: "TaoXu", role: "TOP", statut: "rumeur" }, { joueur: "Oleg", role: "JNG", statut: "rumeur" }, { joueur: "PandaHamza", role: "MID", statut: "rumeur" }, { joueur: "Looki", role: "ADC", statut: "rumeur" }, { joueur: "Myrtus", role: "SUP", statut: "rumeur" }],
       "PAIN": [{ joueur: "Boal", role: "TOP", statut: "confirmé" }, { joueur: "STEPZ", role: "JNG", statut: "confirmé" }, { joueur: "Namiru", role: "MID", statut: "confirmé" }, { joueur: "Rabelo", role: "ADC", statut: "confirmé" }, { joueur: "Trymbi", role: "SUP", statut: "confirmé" }],
       "IG": [{ joueur: "TheShy", role: "TOP", statut: "confirmé" }, { joueur: "Zika", role: "TOP", statut: "confirmé" }, { joueur: "Wei", role: "JNG", statut: "confirmé" }, { joueur: "Rookie", role: "MID", statut: "confirmé" }, { joueur: "Elk", role: "ADC", statut: "confirmé" }, { joueur: "chesterbb", role: "ADC", statut: "confirmé" }, { joueur: "Meiko", role: "SUP", statut: "confirmé" }],
-      "WBG": [{ joueur: "HOYA", role: "TOP", statut: "rumeur" }, { joueur: "Guwon", role: "JNG", statut: "rumeur" }, { joueur: "Xiaohu", role: "MID", statut: "confirmé" }, { joueur: "GALA", role: "ADC", statut: "confirmé" }, { joueur: "Later", role: "ADC", statut: "confirmé" }, { joueur: "Ming", role: "SUP", statut: "rumeur" }]
+      "WBG": [{ joueur: "HOYA", role: "TOP", statut: "rumeur" }, { joueur: "Guwon", role: "JNG", statut: "rumeur" }, { joueur: "Xiaohu", role: "MID", statut: "confirmé" }, { joueur: "GALA", role: "ADC", statut: "confirmé" }, { joueur: "Later", role: "ADC", statut: "confirmé" }, { joueur: "Ming", role: "SUP", statut: "confirmé" }]
     },
     items: [
       /* Fin de la Saison 3 de 2026 (5 janvier 2027) */
