@@ -4,7 +4,7 @@
    statut: "officiel" | "rumeur", joueur, role: "TOP" | "JNG" | "MID" | "ADC" | "SUP" ("" si inconnu),
    clubSource (arrivée) ou clubDestination (départ, sigle de data/teams.js ou nom), commentaire: "" ou clé traduite
    (retraite, accord, rachat), source (adresse) }. Champ inconnu : "".
-   N'ajouter que des mouvements dont la source est vérifiable. État au 21 décembre 2026. */
+   N'ajouter que des mouvements dont la source est vérifiable. État au 22 décembre 2026. */
 window.LOL_MERCATO = {
   "BFX": [
     {"date": "2026-11-20", "type": "arrivée", "statut": "officiel", "joueur": "Vincenzo", "role": "JNG", "clubSource": "", "commentaire": "", "source": "https://www.strafe.com/news/read/lck-2027-transfer-market-tracker-all-moves/"},
@@ -181,6 +181,8 @@ window.LOL_MERCATO = {
     {"date": "2026-10-22", "type": "arrivée", "statut": "rumeur", "joueur": "Serin", "role": "MID", "clubSource": "TH", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lfl-serin-ferait-un-retour-chez-galions-pour-2027_137373"}
   ],
   "GX": [
+    {"date": "2026-12-21", "type": "départ", "statut": "officiel", "joueur": "Jun", "role": "SUP", "clubDestination": "TH", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lec-team-heretics-officialise-le-recrutement-de-jackies-et-jun-ainsi-que-le-maintien-de-hype-pour-2027_137930"},
+    {"date": "2026-12-21", "type": "départ", "statut": "officiel", "joueur": "Jackies", "role": "MID", "clubDestination": "TH", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lec-team-heretics-officialise-le-recrutement-de-jackies-et-jun-ainsi-que-le-maintien-de-hype-pour-2027_137930"},
     {"date": "2026-12-16", "type": "arrivée", "statut": "officiel", "joueur": "Piero", "role": "SUP", "clubSource": "SLY", "commentaire": "", "source": "https://team-aaa.com/fr/actualite/mercato-lol-lec-giantx-officialise-son-roster-complet-pour-2027_137894"},
     {"date": "2026-11-14", "type": "départ", "statut": "officiel", "joueur": "Lot", "role": "", "clubDestination": "", "commentaire": "", "source": "https://www.strafe.com/news/read/lec-2027-transfer-market-tracker-all-moves-so-far/"},
     {"date": "2026-11-14", "type": "départ", "statut": "officiel", "joueur": "Oscarinin", "role": "TOP", "clubDestination": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lec-giantx-officialise-les-departs-doscarinin-et-flakked_137642"},
@@ -336,14 +338,15 @@ window.LOL_MERCATO = {
     {"date": "2026-11-25", "type": "arrivée", "statut": "officiel", "joueur": "Zeus", "role": "TOP", "clubSource": "HLE", "commentaire": "", "source": "https://www.invenglobal.com/articles/29114/zeus-choi-woo-je-returns-to-t1"}
   ],
   "TH": [
+    {"date": "2026-12-21", "type": "arrivée", "statut": "officiel", "joueur": "Jun", "role": "SUP", "clubSource": "GX", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lec-team-heretics-officialise-le-recrutement-de-jackies-et-jun-ainsi-que-le-maintien-de-hype-pour-2027_137930"},
     {"date": "2026-11-25", "type": "départ", "statut": "rumeur", "joueur": "Daglas", "role": "JNG", "clubDestination": "SHF", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lec-shifters-bouclerait-son-effectif-2027-avec-le-recrutement-de-daglas-comme-jungler_137736"},
     {"date": "2026-11-18", "type": "départ", "statut": "officiel", "joueur": "Daglas", "role": "JNG", "clubDestination": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/le-mercato-league-of-legends-de-lintersaison-2026-2027-tous-les-transferts-toutes-les-rumeurs_137145"},
     {"date": "2026-11-06", "type": "départ", "statut": "officiel", "joueur": "Way", "role": "SUP", "clubDestination": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lec-team-heretics-officialise-le-depart-de-son-support-way_137540"},
     {"date": "2026-11-03", "type": "prolongation", "statut": "officiel", "joueur": "Tracyn", "role": "TOP", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lec-team-heretics-prolonge-son-troplaner-tracyn-jusquen-2028_137500"},
     {"date": "2026-11-03", "type": "départ", "statut": "officiel", "joueur": "Serin", "role": "MID", "clubDestination": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lec-team-heretics-acte-le-depart-de-serin-et-lance-sa-reconstruction_137436"},
-    {"date": "2026-11-02", "type": "prolongation", "statut": "rumeur", "joueur": "Hype", "role": "ADC", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lec-team-heretics-conserverait-hype-comme-botlaner-pour-la-saison-2027_137497"},
+    {"date": "2026-12-21", "type": "prolongation", "statut": "officiel", "joueur": "Hype", "role": "ADC", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lec-team-heretics-officialise-le-recrutement-de-jackies-et-jun-ainsi-que-le-maintien-de-hype-pour-2027_137930"},
     {"date": "2026-12-10", "type": "arrivée", "statut": "officiel", "joueur": "Razork", "role": "JNG", "clubSource": "FNC", "commentaire": "", "source": "https://www.strafe.com/news/read/razork-returns-to-team-heretics-after-five-seasons-with-fnatic/"},
-    {"date": "2026-09-20", "type": "arrivée", "statut": "rumeur", "joueur": "Jackies", "role": "MID", "clubSource": "GX", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lec-jackies-ferait-route-vers-team-heretics-en-prevision-de-la-saison-2027_137144"}
+    {"date": "2026-12-21", "type": "arrivée", "statut": "officiel", "joueur": "Jackies", "role": "MID", "clubSource": "GX", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lec-team-heretics-officialise-le-recrutement-de-jackies-et-jun-ainsi-que-le-maintien-de-hype-pour-2027_137930"}
   ],
   "TL": [
     {"date": "2026-12-10", "type": "arrivée", "statut": "officiel", "joueur": "Ackerman", "role": "SUP", "clubSource": "LOS", "commentaire": "", "source": "https://www.strafe.com/news/read/team-liquid-signs-ackerman-to-replace-corejj-for-the-2027-lcs-season/"},
