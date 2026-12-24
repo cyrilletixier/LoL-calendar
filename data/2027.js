@@ -1,4 +1,4 @@
-/* Données 2027 connues au 23 décembre 2026 (format décrit dans data/2026.js).
+/* Données 2027 connues au 24 décembre 2026 (format décrit dans data/2026.js).
    Calendrier officiel des patchs (Riot), débuts du LEC, de la LCS et du CBLOL annoncés ; pour les compétitions
    internationales, seuls les lieux et quelques dates provisoires sont connus : elles restent planned (annoncé)
    et approx (dates approximatives) tant que Riot n'a pas publié le calendrier.
@@ -6,7 +6,7 @@
 (function () {
   window.LOL_DATA = window.LOL_DATA || { years: {} };
   window.LOL_DATA.years[2027] = {
-    /* Composition 2027 par sigle d'équipe (vue Mercato), état au 23 décembre 2026. statut : "confirmé" (annonce officielle
+    /* Composition 2027 par sigle d'équipe (vue Mercato), état au 24 décembre 2026. statut : "confirmé" (annonce officielle
        ou contrat en cours donné sans balise rumeur) ou "rumeur". Les postes non pourvus ou inconnus sont absents. */
     rosters: {
       "FNC": [{ joueur: "Soboro", role: "TOP", statut: "rumeur" }, { joueur: "Yike", role: "JNG", statut: "rumeur" }, { joueur: "Vladi", role: "MID", statut: "rumeur" }, { joueur: "Doggo", role: "ADC", statut: "rumeur" }, { joueur: "Labrov", role: "SUP", statut: "rumeur" }],
@@ -16,7 +16,7 @@
       "KC": [{ joueur: "Canna", role: "TOP", statut: "rumeur" }, { joueur: "SkewMond", role: "JNG", statut: "confirmé" }, { joueur: "Kyeahoo", role: "MID", statut: "confirmé" }, { joueur: "Caliste", role: "ADC", statut: "confirmé" }, { joueur: "Busio", role: "SUP", statut: "rumeur" }],
       "MKOI": [{ joueur: "BrokenBlade", role: "TOP", statut: "confirmé" }, { joueur: "Elyoya", role: "JNG", statut: "confirmé" }, { joueur: "Jojopyun", role: "MID", statut: "confirmé" }, { joueur: "Carzzy", role: "ADC", statut: "confirmé" }, { joueur: "Alvaro", role: "SUP", statut: "confirmé" }],
       "NAVI": [{ joueur: "Zest", role: "TOP", statut: "rumeur" }, { joueur: "Rhilech", role: "JNG", statut: "confirmé" }, { joueur: "Karis", role: "MID", statut: "rumeur" }, { joueur: "Supa", role: "ADC", statut: "rumeur" }, { joueur: "Parus", role: "SUP", statut: "rumeur" }],
-      "SHF": [{ joueur: "Adam", role: "TOP", statut: "rumeur" }, { joueur: "Daglas", role: "JNG", statut: "rumeur" }, { joueur: "Kamiloo", role: "MID", statut: "confirmé" }, { joueur: "SamD", role: "ADC", statut: "rumeur" }, { joueur: "Fleshy", role: "SUP", statut: "rumeur" }],
+      "SHF": [{ joueur: "Adam", role: "TOP", statut: "rumeur" }, { joueur: "Daglas", role: "JNG", statut: "confirmé" }, { joueur: "Kamiloo", role: "MID", statut: "confirmé" }, { joueur: "SamD", role: "ADC", statut: "confirmé" }, { joueur: "Fleshy", role: "SUP", statut: "confirmé" }],
       "SK": [{ joueur: "Kryze", role: "TOP", statut: "confirmé" }, { joueur: "Zicssi", role: "JNG", statut: "confirmé" }, { joueur: "SlowQ", role: "MID", statut: "confirmé" }, { joueur: "3XA", role: "ADC", statut: "confirmé" }, { joueur: "Lospa", role: "SUP", statut: "confirmé" }],
       "VIT": [{ joueur: "Gakgos", role: "TOP", statut: "confirmé" }, { joueur: "Sheo", role: "JNG", statut: "confirmé" }, { joueur: "Guti", role: "MID", statut: "confirmé" }, { joueur: "Jopa", role: "ADC", statut: "confirmé" }, { joueur: "Targamas", role: "SUP", statut: "confirmé" }],
       "BFX": [{ joueur: "Thanatos", role: "TOP", statut: "confirmé" }, { joueur: "Vincenzo", role: "JNG", statut: "confirmé" }, { joueur: "VicLaLee", role: "MID", statut: "confirmé" }, { joueur: "Noah", role: "ADC", statut: "confirmé" }, { joueur: "Quantum", role: "SUP", statut: "confirmé" }],
