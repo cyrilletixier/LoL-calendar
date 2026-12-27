@@ -4,7 +4,7 @@
    statut: "officiel" | "rumeur", joueur, role: "TOP" | "JNG" | "MID" | "ADC" | "SUP" ("" si inconnu),
    clubSource (arrivée) ou clubDestination (départ, sigle de data/teams.js ou nom), commentaire: "" ou clé traduite
    (retraite, accord, rachat), source (adresse) }. Champ inconnu : "".
-   N'ajouter que des mouvements dont la source est vérifiable. État au 24 décembre 2026. */
+   N'ajouter que des mouvements dont la source est vérifiable. État au 27 décembre 2026. */
 window.LOL_MERCATO = {
   "BFX": [
     {"date": "2026-11-20", "type": "arrivée", "statut": "officiel", "joueur": "Vincenzo", "role": "JNG", "clubSource": "", "commentaire": "", "source": "https://www.strafe.com/news/read/lck-2027-transfer-market-tracker-all-moves/"},
@@ -18,6 +18,7 @@ window.LOL_MERCATO = {
     {"date": "2026-11-26", "type": "départ", "statut": "officiel", "joueur": "Taeyoon", "role": "ADC", "clubDestination": "KT", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lck-les-premieres-annonces-tombent-du-cote-des-equipes-coreennes_137656"}
   ],
   "BLG": [
+    {"date": "2026-12", "type": "prolongation", "statut": "officiel", "joueur": "Bin", "role": "TOP", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-bilibili-gaming-prolonge-bin-jusquen-2028-et-boucle-son-mercato-2027_137949"},
     {"date": "2026-12-22", "type": "arrivée", "statut": "officiel", "joueur": "Diable", "role": "ADC", "clubSource": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-bilibili-gaming-officialise-larrivee-de-diable-jusquen-2029-et-prolonge-daeny_137936"},
     {"date": "2026-12-13", "type": "arrivée", "statut": "rumeur", "joueur": "Keshi", "role": "TOP", "clubSource": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"},
     {"date": "2026-11-17", "type": "fin de contrat", "statut": "officiel", "joueur": "Bin", "role": "TOP", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lpl-les-premieres-rumeurs-agitent-la-ligue-chinoise_137690"},
@@ -119,7 +120,7 @@ window.LOL_MERCATO = {
     {"date": "2026-11-20", "type": "arrivée", "statut": "officiel", "joueur": "Kanavi", "role": "JNG", "clubSource": "HLE", "commentaire": "", "source": "https://x.com/DplusKia/status/2123746641744482355"},
     {"date": "2026-11-20", "type": "arrivée", "statut": "officiel", "joueur": "Doran", "role": "TOP", "clubSource": "T1", "commentaire": "", "source": "https://x.com/DplusKia/status/2123745977987473551"},
     {"date": "2026-11-19", "type": "prolongation", "statut": "officiel", "joueur": "Smash", "role": "ADC", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/le-mercato-league-of-legends-de-lintersaison-2026-2027-tous-les-transferts-toutes-les-rumeurs_137145"},
-    {"date": "2026-11-19", "type": "prolongation", "statut": "officiel", "joueur": "ShowMaker", "role": "MID", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/le-mercato-league-of-legends-de-lintersaison-2026-2027-tous-les-transferts-toutes-les-rumeurs_137145"}
+    {"date": "2026-11-19", "type": "prolongation", "statut": "officiel", "joueur": "ShowMaker", "role": "MID", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/le-mercato-league-of-legends-de-lintersaison-2026-2027-tous-les-transferts-toutes-les-rumeurs_137145"},
   ],
   "DNS": [
     {"date": "2026-11-24", "type": "départ", "statut": "officiel", "joueur": "Sharvel", "role": "JNG", "clubDestination": "GEN", "commentaire": "", "source": "https://www.invenglobal.com/articles/29049/geng-completes-2027-roster-with-signings-of-siwoo-sharvel-and-cloud"},
@@ -247,7 +248,7 @@ window.LOL_MERCATO = {
   "LOS": [
     {"date": "2026-12-10", "type": "départ", "statut": "officiel", "joueur": "Ackerman", "role": "SUP", "clubDestination": "TL", "commentaire": "", "source": "https://www.strafe.com/news/read/team-liquid-signs-ackerman-to-replace-corejj-for-the-2027-lcs-season/"},
     {"date": "2026-12-16", "type": "départ", "statut": "officiel", "joueur": "Feisty", "role": "MID", "clubDestination": "GX", "commentaire": "", "source": "https://team-aaa.com/fr/actualite/mercato-lol-lec-giantx-officialise-son-roster-complet-pour-2027_137894"},
-    {"date": "2026-11-14", "type": "départ", "statut": "rumeur", "joueur": "Zest", "role": "TOP", "clubDestination": "NAVI", "commentaire": "", "source": "https://www.strafe.com/news/read/cblol-2026-champion-zest-reportedly-agrees-to-join-navi-for-lec-2027/"},
+    {"date": "2026-12", "type": "départ", "statut": "officiel", "joueur": "Zest", "role": "TOP", "clubDestination": "NAVI", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lec-natus-vincere-officialise-son-roster-2027-avec-zest-karis-et-supa_137948"},
     {"date": "2026-11-20", "type": "arrivée", "statut": "rumeur", "joueur": "FIESTA", "role": "MID", "clubSource": "VIT", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/le-mercato-league-of-legends-de-lintersaison-2026-2027-tous-les-transferts-toutes-les-rumeurs_137145"}
   ],
   "LYON": [
@@ -268,12 +269,12 @@ window.LOL_MERCATO = {
     {"date": "2026-12-01", "type": "prolongation", "statut": "officiel", "joueur": "Alvaro", "role": "SUP", "commentaire": "", "source": "https://www.strafe.com/news/read/lec-2027-transfer-market-tracker-all-moves-so-far/"}
   ],
   "NAVI": [
-    {"date": "2026-11-19", "type": "arrivée", "statut": "rumeur", "joueur": "Karis", "role": "MID", "clubSource": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lec-le-midlaner-coreen-karis-completerait-le-roster-de-navi-pour-2027_137687"},
+    {"date": "2026-12", "type": "arrivée", "statut": "officiel", "joueur": "Karis", "role": "MID", "clubSource": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lec-natus-vincere-officialise-son-roster-2027-avec-zest-karis-et-supa_137948"},
     {"date": "2026-11-17", "type": "départ", "statut": "officiel", "joueur": "SamD", "role": "ADC", "clubDestination": "SHF", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/le-mercato-league-of-legends-de-lintersaison-2026-2027-tous-les-transferts-toutes-les-rumeurs_137145"},
-    {"date": "2026-11-14", "type": "arrivée", "statut": "rumeur", "joueur": "Zest", "role": "TOP", "clubSource": "LOS", "commentaire": "", "source": "https://www.strafe.com/news/read/cblol-2026-champion-zest-reportedly-agrees-to-join-navi-for-lec-2027/"},
-    {"date": "2026-11-12", "type": "arrivée", "statut": "rumeur", "joueur": "Supa", "role": "ADC", "clubSource": "MKOI", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lec-supa-rejoindrait-navi-pour-la-saison-2027_137601"},
-    {"date": "2026-11-12", "type": "prolongation", "statut": "rumeur", "joueur": "Parus", "role": "SUP", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lec-parus-honorerait-son-contrat-chez-navi-pour-la-saison-2027_137606"},
-    {"date": "2026-10-29", "type": "prolongation", "statut": "rumeur", "joueur": "Rhilech", "role": "JNG", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lec-navi-preparerait-2027-en-reconstruisant-son-equipe-autour-de-rhilech_137464"}
+    {"date": "2026-12", "type": "arrivée", "statut": "officiel", "joueur": "Zest", "role": "TOP", "clubSource": "LOS", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lec-natus-vincere-officialise-son-roster-2027-avec-zest-karis-et-supa_137948"},
+    {"date": "2026-12", "type": "arrivée", "statut": "officiel", "joueur": "Supa", "role": "ADC", "clubSource": "MKOI", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lec-natus-vincere-officialise-son-roster-2027-avec-zest-karis-et-supa_137948"},
+    {"date": "2026-12", "type": "prolongation", "statut": "officiel", "joueur": "Parus", "role": "SUP", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lec-natus-vincere-officialise-son-roster-2027-avec-zest-karis-et-supa_137948"},
+    {"date": "2026-12", "type": "prolongation", "statut": "officiel", "joueur": "Rhilech", "role": "JNG", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lec-natus-vincere-officialise-son-roster-2027-avec-zest-karis-et-supa_137948"}
   ],
   "NS": [
     {"date": "2026-11-19", "type": "arrivée", "statut": "officiel", "joueur": "Pyosik", "role": "JNG", "clubSource": "", "commentaire": "", "source": "https://www.strafe.com/news/read/lck-2027-transfer-market-tracker-all-moves/"},
@@ -289,7 +290,7 @@ window.LOL_MERCATO = {
   "SHF": [
     {"date": "2026-12-19", "type": "départ", "statut": "officiel", "joueur": "Trymbi", "role": "SUP", "clubDestination": "PAIN", "commentaire": "", "source": "https://maisesports.com.br/copa-cblol-2027-pain-anuncia-elenco-e-comissao-tecnica"},
     {"date": "2026-12-22", "type": "arrivée", "statut": "officiel", "joueur": "Daglas", "role": "JNG", "clubSource": "TH", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lec-shifters-officialise-larrivee-de-daglas-dans-la-jungle-pour-2027_137944"},
-    {"date": "2026-11-25", "type": "arrivée", "statut": "rumeur", "joueur": "Adam", "role": "TOP", "clubSource": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lec-shifters-bouclerait-son-effectif-2027-avec-le-recrutement-de-daglas-comme-jungler_137736"},
+    {"date": "2026-12", "type": "arrivée", "statut": "officiel", "joueur": "Adam", "role": "TOP", "clubSource": "", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lec-shifters-officialise-le-retour-dadam-sur-la-toplane-pour-2027_137943"},
     {"date": "2026-12-23", "type": "arrivée", "statut": "officiel", "joueur": "SamD", "role": "ADC", "clubSource": "NAVI", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lec-shifters-officialise-larrivee-de-samd-comme-nouveau-botlaner-pour-2027_137945"},
     {"date": "2026-12-22", "type": "arrivée", "statut": "officiel", "joueur": "Kamiloo", "role": "MID", "clubSource": "KCB", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lec-shifters-officialise-le-recrutement-de-kamiloo-pour-la-saison-2027_137937"},
     {"date": "2026-12-23", "type": "arrivée", "statut": "officiel", "joueur": "Fleshy", "role": "SUP", "clubSource": "VIT", "commentaire": "", "source": "https://www.team-aaa.com/fr/actualite/mercato-lol-lec-shifters-officialise-larrivee-de-samd-comme-nouveau-botlaner-pour-2027_137945"},
