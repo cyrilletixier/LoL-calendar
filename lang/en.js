@@ -159,6 +159,8 @@ window.LOL_I18N.en = {
     pickTeam: "Pick a league, then a team, to see its 2026 roster, the 2027 picture and recent moves.",
     note: "Moves and rumours entered from public sources; the site fetches no live news. A rumour is not an announcement.",
     back: "Back to the calendar",
+    perf: "Performance score out of 100",
+    perfNote: "Score out of 100: average rank among LEC players in the same role (KDA, kill participation, damage share, damage per minute, gold per minute, CS per minute and vision share), summer 2026, from gol.gg.",
     roster: "2026 roster",
     rosterEmpty: "2026 roster not filled in for this team.",
     roster27: "2027 roster (in progress)",

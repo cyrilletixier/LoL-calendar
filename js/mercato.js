@@ -77,9 +77,49 @@
     var k = STATUS_KEY[st] || st;
     return '<span class="mer-st mer-st-' + esc(k) + '">' + esc(T("statuts", k)) + "</span>";
   }
-  function players(list, withStatus) {
+  /* Note de performance (0 à 100), calculée à l'affichage à partir de data/stats-lec-2026.js (valeurs brutes).
+     Périmètre : joueurs LEC de la composition 2026 ayant des statistiques, au moins MIN_GAMES parties.
+     Pour chaque indicateur, rang du joueur parmi les joueurs LEC du même rôle (0 = le dernier, 1 = le premier) ;
+     la note est la moyenne de ces rangs, sur 100. Il faut au moins deux joueurs du même rôle. */
+  var STATS = (window.LOL_STATS && window.LOL_STATS.players) || [];
+  var PERF_METRICS = ["kda", "kp", "dmg", "dpm", "gpm", "cs", "vs"];
+  var MIN_GAMES = 10;
+  var PERF = null;
+  function norm(s) { return String(s).replace(/\s+/g, "").toLowerCase(); }
+  function perfKey(code, joueur) { return code + "|" + joueur; }
+  function perfScores() {
+    if (PERF) return PERF;
+    PERF = {};
+    var byName = {}, items = [];
+    STATS.forEach(function (s) { byName[norm(s.p)] = s; });
+    Object.keys(R26).forEach(function (code) {
+      if (leagueOf(code) !== "LEC") return;
+      (R26[code] || []).forEach(function (e) {
+        var s = byName[norm(e.joueur)];
+        if (s && e.role && s.g >= MIN_GAMES) items.push({ key: perfKey(code, e.joueur), role: e.role, s: s });
+      });
+    });
+    items.forEach(function (it) {
+      var peers = items.filter(function (o) { return o.role === it.role; });
+      if (peers.length < 2) return;
+      var sum = 0;
+      PERF_METRICS.forEach(function (m) {
+        var below = peers.filter(function (o) { return o.s[m] < it.s[m]; }).length;
+        sum += below / (peers.length - 1);
+      });
+      PERF[it.key] = Math.round((sum / PERF_METRICS.length) * 100);
+    });
+    return PERF;
+  }
+  function perfOf(code, joueur) {
+    var v = perfScores()[perfKey(code, joueur)];
+    return v === undefined ? null : v;
+  }
+  function players(list, withStatus, code) {
     return '<ul class="mer-list">' + byRole(list).map(function (p) {
+      var perf = code ? perfOf(code, p.joueur) : null;
       return '<li><span class="mer-role">' + esc(p.role ? T("roles", p.role) : "") + "</span> <b>" + esc(p.joueur) + "</b>" +
+        (perf !== null ? ' <span class="mer-perf" title="' + esc(T("perf")) + '">' + perf + "</span>" : "") +
         (withStatus && p.statut ? " " + status(p.statut) : "") + "</li>";
     }).join("") + "</ul>";
   }
@@ -135,7 +175,8 @@
     var r26 = R26[code] || [], r27 = R27[code] || [];
     var mv = (MERCATO[code] || []).slice().sort(function (a, b) { return a.date < b.date ? 1 : a.date > b.date ? -1 : 0; });
     var h = "<h3>" + esc(T("roster")) + "</h3>";
-    h += r26.length ? players(r26, false) : '<p class="mer-empty">' + esc(T("rosterEmpty")) + "</p>";
+    h += r26.length ? players(r26, false, code) : '<p class="mer-empty">' + esc(T("rosterEmpty")) + "</p>";
+    if (r26.some(function (p) { return perfOf(code, p.joueur) !== null; })) h += '<p class="mer-empty">' + esc(T("perfNote")) + "</p>";
     h += "<h3>" + esc(T("roster27")) + "</h3>";
     h += r27.length ? players(r27, true) : '<p class="mer-empty">' + esc(T("roster27Empty")) + "</p>";
     h += "<h3>" + esc(T("moves")) + "</h3>";

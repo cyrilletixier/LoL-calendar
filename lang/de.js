@@ -77,6 +77,8 @@ window.LOL_I18N.de = {
     pickTeam: "Wähle eine Liga und dann ein Team, um den Kader 2026, den Stand für 2027 und die jüngsten Wechsel zu sehen.",
     note: "Wechsel und Gerüchte aus öffentlichen Quellen; die Seite ruft keine Live-Nachrichten ab. Ein Gerücht ist keine Ankündigung.",
     back: "Zurück zum Kalender",
+    perf: "Leistungswert von 100",
+    perfNote: "Wert von 100: durchschnittlicher Rang unter den LEC-Spielern derselben Rolle (KDA, Kill-Beteiligung, Schadensanteil, Schaden pro Minute, Gold pro Minute, CS pro Minute und Sichtanteil), Sommer 2026, laut gol.gg.",
     roster: "Kader 2026",
     rosterEmpty: "Kader 2026 für dieses Team nicht erfasst.",
     roster27: "Kader 2027 (im Aufbau)",

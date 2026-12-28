@@ -32,6 +32,7 @@ index.html        structure de la page et styles (aucun texte affiché)
 js/app.js         logique d'affichage (aucun texte affiché)
 data/2009.js … data/2027.js   données de chaque année, indépendantes de la langue : identifiants, dates, couloirs, résultats
 data/teams.js     équipes : sigle, nom, couleur de la pastille, logo et ligue (lg) facultatifs
+data/stats-lec-2026.js   statistiques brutes des joueurs LEC (saison d'été 2026, gol.gg) ; la note sur 100 de la vue Mercato est calculée à partir d'elles
 lang/fr.js        tous les textes en français (langue de référence)
 lang/en.js        tous les textes en anglais (première langue de secours)
 lang/es.js, pt.js, de.js, pl.js, tr.js, ko.js, zh.js, vi.js   les autres langues

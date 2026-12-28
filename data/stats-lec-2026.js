@@ -1,0 +1,62 @@
+/* Statistiques joueurs LEC, saison d'été 2026, par joueur (valeurs brutes).
+   Source : gol.gg, tableau « LEC 2026 Summer Season » (https://gol.gg/players/list/season-S16/split-Summer/tournament-LEC%202026%20Summer%20Season/).
+   g : parties ; kda : KDA ; kp : participation aux kills (%) ; dmg : part des dégâts (%) ; dpm : dégâts par minute ;
+   gpm : or par minute ; cs : CS par minute ; vs : part du score de vision (%).
+   La note sur 100 est calculée à l'affichage (js/mercato.js) à partir de ces valeurs : ne pas la saisir ici.
+   Nom : identique à celui de gol.gg (les espaces et la casse sont ignorés pour le rapprochement avec data/2026.js). */
+window.LOL_STATS = {
+  window: "LEC 2026 Summer Season",
+  source: "https://gol.gg/players/list/season-S16/split-Summer/tournament-LEC%202026%20Summer%20Season/",
+  players: [
+  { p: "Alvaro", g: 22, kda: 2.8, kp: 67.7, dmg: 6.9, dpm: 189, gpm: 266, cs: 1.2, vs: 44.0 },
+  { p: "BrokenBlade", g: 21, kda: 2.9, kp: 51.6, dmg: 24.1, dpm: 627, gpm: 410, cs: 8.5, vs: 14.4 },
+  { p: "Busio", g: 20, kda: 4.7, kp: 66.0, dmg: 7.2, dpm: 213, gpm: 269, cs: 1, vs: 41.4 },
+  { p: "Caliste", g: 20, kda: 8.3, kp: 63.4, dmg: 31.0, dpm: 914, gpm: 537, cs: 10.6, vs: 13.5 },
+  { p: "Canna", g: 20, kda: 4.1, kp: 52.6, dmg: 22.4, dpm: 663, gpm: 432, cs: 8.8, vs: 13.9 },
+  { p: "Caps", g: 21, kda: 3.8, kp: 57.2, dmg: 22.8, dpm: 587, gpm: 415, cs: 9, vs: 11.4 },
+  { p: "Carzzy", g: 22, kda: 4.3, kp: 63.5, dmg: 28.4, dpm: 835, gpm: 500, cs: 10, vs: 13.3 },
+  { p: "Daglas", g: 19, kda: 1.8, kp: 68.3, dmg: 16.0, dpm: 373, gpm: 361, cs: 7.2, vs: 19.0 },
+  { p: "Elyoya", g: 22, kda: 4.5, kp: 73.1, dmg: 16.5, dpm: 462, gpm: 398, cs: 7.1, vs: 17.5 },
+  { p: "FIESTA", g: 22, kda: 2.7, kp: 57.6, dmg: 26.5, dpm: 754, gpm: 409, cs: 8.4, vs: 13.0 },
+  { p: "Flakked", g: 24, kda: 4.1, kp: 71.9, dmg: 28.3, dpm: 746, gpm: 468, cs: 9.7, vs: 14.0 },
+  { p: "Fleshy", g: 22, kda: 5.1, kp: 69.4, dmg: 7.5, dpm: 211, gpm: 278, cs: 1.2, vs: 47.5 },
+  { p: "Hans Sama", g: 21, kda: 4.4, kp: 56.5, dmg: 28.9, dpm: 767, gpm: 491, cs: 10.1, vs: 14.1 },
+  { p: "Hype", g: 19, kda: 2.2, kp: 67.5, dmg: 28.8, dpm: 666, gpm: 438, cs: 10.1, vs: 14.0 },
+  { p: "Isma", g: 24, kda: 3.9, kp: 71.9, dmg: 16.1, dpm: 439, gpm: 385, cs: 7.1, vs: 17.1 },
+  { p: "Jackies", g: 24, kda: 3.7, kp: 64.9, dmg: 26.4, dpm: 702, gpm: 411, cs: 9, vs: 13.5 },
+  { p: "Jopa", g: 20, kda: 3.7, kp: 69.5, dmg: 30.6, dpm: 807, gpm: 496, cs: 10, vs: 12.1 },
+  { p: "Jun", g: 24, kda: 3.7, kp: 77.6, dmg: 6.8, dpm: 173, gpm: 258, cs: 1.1, vs: 44.2 },
+  { p: "Kyeahoo", g: 20, kda: 5.1, kp: 59.5, dmg: 22.6, dpm: 657, gpm: 417, cs: 8.8, vs: 12.7 },
+  { p: "Labrov", g: 21, kda: 3, kp: 67.0, dmg: 6.5, dpm: 172, gpm: 264, cs: 1, vs: 40.9 },
+  { p: "Lospa", g: 22, kda: 3.4, kp: 69.9, dmg: 5.5, dpm: 130, gpm: 249, cs: 1, vs: 43.7 },
+  { p: "Lyncas", g: 22, kda: 4.2, kp: 59.8, dmg: 14.5, dpm: 421, gpm: 384, cs: 6.6, vs: 14.8 },
+  { p: "Maynter", g: 21, kda: 3.2, kp: 55.9, dmg: 20.8, dpm: 507, gpm: 388, cs: 8, vs: 11.1 },
+  { p: "Mikyx", g: 20, kda: 2.4, kp: 80.5, dmg: 7.6, dpm: 196, gpm: 272, cs: 1, vs: 47.1 },
+  { p: "Myrwn", g: 22, kda: 2.8, kp: 55.3, dmg: 22.5, dpm: 622, gpm: 380, cs: 8.3, vs: 13.4 },
+  { p: "NaakNako", g: 22, kda: 3.2, kp: 48.9, dmg: 23.1, dpm: 652, gpm: 424, cs: 8.8, vs: 11.4 },
+  { p: "Oscarinin", g: 24, kda: 2.6, kp: 56.5, dmg: 22.4, dpm: 606, gpm: 376, cs: 8.2, vs: 11.2 },
+  { p: "Paduck", g: 21, kda: 1.7, kp: 52.7, dmg: 26.0, dpm: 637, gpm: 421, cs: 9, vs: 12.4 },
+  { p: "Parus", g: 21, kda: 3.2, kp: 71.4, dmg: 8.1, dpm: 203, gpm: 264, cs: 1, vs: 44.4 },
+  { p: "Poby", g: 21, kda: 4.5, kp: 66.4, dmg: 24.8, dpm: 609, gpm: 393, cs: 9.1, vs: 11.3 },
+  { p: "Razork", g: 22, kda: 2.6, kp: 70.2, dmg: 18.1, dpm: 426, gpm: 393, cs: 7.4, vs: 17.8 },
+  { p: "Rhilech", g: 21, kda: 4.3, kp: 76.1, dmg: 17.9, dpm: 442, gpm: 406, cs: 7.5, vs: 18.0 },
+  { p: "Rooster", g: 21, kda: 2.6, kp: 58.8, dmg: 20.3, dpm: 510, gpm: 380, cs: 8.4, vs: 12.5 },
+  { p: "SamD", g: 21, kda: 3.5, kp: 59.5, dmg: 28.4, dpm: 702, gpm: 503, cs: 10.4, vs: 15.0 },
+  { p: "Serin", g: 19, kda: 2.3, kp: 66.2, dmg: 27.1, dpm: 621, gpm: 366, cs: 8.9, vs: 12.0 },
+  { p: "Sheo", g: 21, kda: 2.1, kp: 71.3, dmg: 18.5, dpm: 455, gpm: 379, cs: 6.8, vs: 16.8 },
+  { p: "Skeanz", g: 20, kda: 3.1, kp: 72.9, dmg: 16.7, dpm: 442, gpm: 387, cs: 6.6, vs: 14.6 },
+  { p: "SkewMond", g: 21, kda: 5.1, kp: 68.7, dmg: 17.7, dpm: 462, gpm: 413, cs: 7.4, vs: 19.2 },
+  { p: "SlowQ", g: 20, kda: 2.6, kp: 63.1, dmg: 22.1, dpm: 587, gpm: 400, cs: 8.9, vs: 12.0 },
+  { p: "Soboro", g: 22, kda: 2.5, kp: 55.9, dmg: 23.9, dpm: 566, gpm: 381, cs: 8.2, vs: 12.2 },
+  { p: "Stend", g: 21, kda: 2.4, kp: 76.7, dmg: 6.4, dpm: 160, gpm: 254, cs: 1.1, vs: 45.2 },
+  { p: "Supa", g: 22, kda: 2.9, kp: 57.5, dmg: 26.9, dpm: 748, gpm: 490, cs: 9.7, vs: 12.5 },
+  { p: "Tracyn", g: 19, kda: 1.6, kp: 48.2, dmg: 21.2, dpm: 496, gpm: 380, cs: 8.9, vs: 10.9 },
+  { p: "Upset", g: 22, kda: 4.5, kp: 63.0, dmg: 28.8, dpm: 692, gpm: 477, cs: 10.3, vs: 12.9 },
+  { p: "Vladi", g: 22, kda: 3.6, kp: 69.2, dmg: 23.7, dpm: 559, gpm: 399, cs: 8.9, vs: 13.3 },
+  { p: "Way", g: 19, kda: 2.1, kp: 76.0, dmg: 6.9, dpm: 155, gpm: 245, cs: 1, vs: 44.1 },
+  { p: "Wunder", g: 20, kda: 1.9, kp: 49.9, dmg: 23.0, dpm: 611, gpm: 397, cs: 8.8, vs: 14.1 },
+  { p: "Yike", g: 20, kda: 4.8, kp: 70.3, dmg: 16.7, dpm: 486, gpm: 442, cs: 7.7, vs: 18.5 },
+  { p: "jojopyun", g: 22, kda: 3.7, kp: 68.3, dmg: 27.2, dpm: 751, gpm: 421, cs: 9.5, vs: 12.5 },
+  { p: "nuc", g: 21, kda: 2.5, kp: 66.2, dmg: 28.8, dpm: 736, gpm: 390, cs: 8.6, vs: 13.1 }
+  ]
+};

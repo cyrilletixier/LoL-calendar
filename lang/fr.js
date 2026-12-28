@@ -84,6 +84,8 @@ window.LOL_I18N.fr = {
     pickTeam: "Choisissez une ligue, puis une équipe, pour voir sa composition 2026, l'état de 2027 et les mouvements récents.",
     note: "Mouvements et rumeurs saisis à partir de sources publiques ; le site ne récupère aucune actualité en direct. Une rumeur n'est pas une annonce.",
     back: "Retour au calendrier",
+    perf: "Note de performance sur 100",
+    perfNote: "Note sur 100 : rang moyen parmi les joueurs LEC du même rôle (KDA, participation aux kills, part des dégâts, dégâts, or, CS et vision par minute), saison d'été 2026, d'après gol.gg.",
     roster: "Composition 2026",
     rosterEmpty: "Composition 2026 non renseignée pour cette équipe.",
     roster27: "Composition 2027 (en construction)",

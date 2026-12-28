@@ -77,6 +77,8 @@ window.LOL_I18N.tr = {
     pickTeam: "Bir lig, ardından bir takım seçerek 2026 kadrosunu, 2027 durumunu ve son hareketleri görün.",
     note: "Hareketler ve söylentiler kamuya açık kaynaklardan girilmiştir; site canlı haber çekmez. Söylenti, duyuru değildir.",
     back: "Takvime dön",
+    perf: "0-100 performans puanı",
+    perfNote: "0-100 puan: aynı roldeki LEC oyuncuları arasındaki ortalama sıra (KDA, öldürmelere katılım, hasar payı, dakika başı hasar, dakika başı altın, dakika başı CS ve görüş payı), 2026 yaz sezonu, gol.gg'ye göre.",
     roster: "2026 kadrosu",
     rosterEmpty: "Bu takım için 2026 kadrosu girilmedi.",
     roster27: "2027 kadrosu (oluşturuluyor)",

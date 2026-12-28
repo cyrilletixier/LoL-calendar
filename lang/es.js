@@ -77,6 +77,8 @@ window.LOL_I18N.es = {
     pickTeam: "Elige una liga y luego un equipo para ver su plantilla de 2026, la situación de 2027 y los movimientos recientes.",
     note: "Movimientos y rumores recogidos de fuentes públicas; el sitio no obtiene noticias en directo. Un rumor no es un anuncio.",
     back: "Volver al calendario",
+    perf: "Nota de rendimiento sobre 100",
+    perfNote: "Nota sobre 100: posición media entre los jugadores de la LEC del mismo rol (KDA, participación en kills, parte del daño, daño por minuto, oro por minuto, CS por minuto y parte de visión), verano 2026, según gol.gg.",
     roster: "Plantilla 2026",
     rosterEmpty: "Plantilla 2026 no disponible para este equipo.",
     roster27: "Plantilla 2027 (en construcción)",

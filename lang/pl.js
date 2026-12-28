@@ -83,6 +83,8 @@ window.LOL_I18N = window.LOL_I18N || {};
       pickTeam: "Wybierz ligę, a potem drużynę, aby zobaczyć skład na 2026, stan na 2027 i ostatnie ruchy.",
       note: "Ruchy i plotki zebrane z publicznych źródeł; strona nie pobiera wiadomości na żywo. Plotka to nie ogłoszenie.",
       back: "Powrót do kalendarza",
+      perf: "Wynik skuteczności w skali 0–100",
+      perfNote: "Wynik w skali 0–100: średnia pozycja wśród graczy LEC na tej samej roli (KDA, udział w zabójstwach, udział w obrażeniach, obrażenia na minutę, złoto na minutę, CS na minutę i udział w wizji), lato 2026, wg gol.gg.",
       roster: "Skład 2026",
       rosterEmpty: "Skład 2026 nie został uzupełniony dla tej drużyny.",
       roster27: "Skład 2027 (w budowie)",

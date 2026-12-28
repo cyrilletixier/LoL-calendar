@@ -77,6 +77,8 @@ window.LOL_I18N.vi = {
     pickTeam: "Chọn giải đấu rồi chọn một đội để xem đội hình 2026, tình hình 2027 và các biến động gần đây.",
     note: "Biến động và tin đồn được nhập từ nguồn công khai; trang không lấy tin tức trực tiếp. Tin đồn không phải thông báo chính thức.",
     back: "Quay lại lịch",
+    perf: "Điểm hiệu suất (thang 100)",
+    perfNote: "Điểm trên 100: thứ hạng trung bình trong số tuyển thủ LEC cùng vị trí (KDA, tỷ lệ tham gia hạ gục, tỷ lệ sát thương, sát thương mỗi phút, vàng mỗi phút, CS mỗi phút và tỷ lệ tầm nhìn), mùa hè 2026, theo gol.gg.",
     roster: "Đội hình 2026",
     rosterEmpty: "Chưa nhập đội hình 2026 của đội này.",
     roster27: "Đội hình 2027 (đang xây dựng)",
